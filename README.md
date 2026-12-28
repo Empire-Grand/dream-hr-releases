@@ -1,5 +1,5 @@
-# Dream HR releases
+# EG DREAM releases
 
-Published builds of Dream HR. Nothing has been released yet.
+Published builds of EG DREAM. Nothing has been released yet.
 
-This repository holds built files only. Dream HR is proprietary software, all rights reserved. Only staff with an account can sign in.
+This repository holds built files only. EG DREAM is proprietary software, all rights reserved. Only staff with an account can sign in.
